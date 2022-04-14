@@ -1,6 +1,6 @@
 Introduction to Project Kafka!
 
-1. What is Kafka?
+## **What is Kafka?**
 Apache Kafka is a distributed data store optimized for ingesting and processing streaming data in real-time.
 
 Kafka provides three main functions to its users:
