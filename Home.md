@@ -5,9 +5,9 @@ Apache Kafka is a distributed data store optimized for ingesting and processing 
 
 Kafka provides three main functions to its users:
 
-> Publish and subscribe to streams of records.
-> Effectively store streams of records in the order in which records were generated.
-> Process streams of records in real time.
+1. Publish and subscribe to streams of records.
+2. Effectively store streams of records in the order in which records were generated.
+3. Process streams of records in real time.
 
 Kafka is primarily used to build real-time streaming data pipelines and applications that adapt to the data streams. It combines messaging, storage, and stream processing to allow storage and analysis of both historical and real-time data.
 
