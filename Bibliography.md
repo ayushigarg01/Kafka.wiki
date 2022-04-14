@@ -5,3 +5,5 @@ W. Schmidt, “Das Magenstumpfkarzinom: (MSK),” Amazon, 1975. [Online]. Availa
 “What is Amazon Elastic Container Registry? - amazon ECR.” [Online]. Available: https://docs.aws.amazon.com/AmazonECR/latest/userguide/what-is-ecr.html. [Accessed: 14-Apr-2022].  
 
 “What is AWS fargate? - amazon ECS - docs.aws.amazon.com.” [Online]. Available: https://docs.aws.amazon.com/AmazonECS/latest/userguide/what-is-fargate.html. [Accessed: 14-Apr-2022]. 
+
+“What is Amazon elastic container ... - docs.aws.amazon.com.” [Online]. Available: https://docs.aws.amazon.com/AmazonECS/latest/developerguide/Welcome.html. [Accessed: 14-Apr-2022]. 
